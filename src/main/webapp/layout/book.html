@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create / Edit Book page</title>
+    <link href="../style/bookStyle.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Create / Edit Book page</h1>
+        
+        <form action="saveBook" method="POST" class="book-form">
+            <table class="book-table">
+                <tbody>
+                    <tr>
+                        <td class="label-cell">book #</td>
+                        <td class="input-cell">
+                            <input type="text" name="bookId" value="1" readonly>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="label-cell">Title</td>
+                        <td class="input-cell">
+                            <input type="text" name="title" value="Les Passagers du Vent, Volume 1" required>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="label-cell">Authors</td>
+                        <td class="input-cell">
+                            <input type="text" name="authors" value="François Bourgeon" required>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="button-section">
+                <button type="submit" class="btn-save">Save</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

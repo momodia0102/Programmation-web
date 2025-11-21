@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create / Edit User</title>
+    <link href="../style/userStyle.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+    <div class="container">
+        <h2>Create / Edit User page</h2>
+        <form class="user-form" action="#" method="post">
+            <table class="user-table">
+                <tbody>
+                    <tr>
+                        <td class="label">user #</td>
+                        <td class="input-cell"><input type="text" name="user_id" readonly></td>
+                    </tr>
+                    <tr>
+                        <td class="label">FirstName</td>
+                        <td class="input-cell"><input type="text" name="firstname"></td>
+                    </tr>
+                    <tr>
+                        <td class="label">LastName</td>
+                        <td class="input-cell"><input type="text" name="lastname"></td>
+                    </tr>
+                    <tr>
+                        <td class="label">Birthdate</td>
+                        <td class="input-cell"><input type="date" name="birthdate"></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="button-section">
+                <button type="submit" class="submit-btn">Save</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

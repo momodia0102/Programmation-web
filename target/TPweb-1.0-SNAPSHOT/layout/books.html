@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List of Books</title>
+    <link href="../style/booksStyle.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+    <div class="container">
+        <h1>List of books</h1>
+        
+        <div class="add-book-section">
+            <button class="btn-add" type="button">
+                <span class="icon">➕</span> Add Book
+            </button>
+        </div>
+
+        <table class="books-table">
+            <thead>
+                <tr>
+                    <th>book #</th>
+                    <th>Title</th>
+                    <th>Authors</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Les Passagers du Vent, Volume 1</td>
+                    <td>Enki Bilal</td>
+                    <td>
+                        <form action="editBook" method="POST" class="action-form">
+                            <button type="submit" class="btn-edit" title="Edit book">
+                                <span class="icon">✏️</span>
+                            </button>
+                            <button type="button" class="btn-delete" title="Delete book">
+                                <span class="icon">🗑️</span>
+                            </button>
+                        </form>
+                    </td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>La Foire aux immortels</td>
+                    <td>François Bourgeon</td>
+                    <td>
+                        <form action="editBook" method="POST" class="action-form">
+                            <button type="submit" class="btn-edit" title="Edit book">
+                                <span class="icon">✏️</span>
+                            </button>
+                            <button type="button" class="btn-delete" title="Delete book">
+                                <span class="icon">🗑️</span>
+                            </button>
+                        </form>
+                    </td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Le Seigneur des Anneaux</td>
+                    <td>J.R.R. Tolkien</td>
+                    <td>
+                        <form action="editBook" method="POST" class="action-form">
+                            <button type="submit" class="btn-edit" title="Edit book">
+                                <span class="icon">✏️</span>
+                            </button>
+                            <button type="button" class="btn-delete" title="Delete book">
+                                <span class="icon">🗑️</span>
+                            </button>
+                        </form>
+                    </td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Harry Potter à l'école des sorciers</td>
+                    <td>J.K. Rowling</td>
+                    <td>
+                        <form action="editBook" method="POST" class="action-form">
+                            <button type="submit" class="btn-edit" title="Edit book">
+                                <span class="icon">✏️</span>
+                            </button>
+                            <button type="button" class="btn-delete" title="Delete book">
+                                <span class="icon">🗑️</span>
+                            </button>
+                        </form>
+                    </td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>1984</td>
+                    <td>George Orwell</td>
+                    <td>
+                        <form action="editBook" method="POST" class="action-form">
+                            <button type="submit" class="btn-edit" title="Edit book">
+                                <span class="icon">✏️</span>
+                            </button>
+                            <button type="button" class="btn-delete" title="Delete book">
+                                <span class="icon">🗑️</span>
+                            </button>
+                        </form>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

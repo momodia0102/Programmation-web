@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List of Users</title>
+    <link href="../style/bookStyle.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+    <div class="container">
+        <h1>List of users</h1>
+        
+        <div class="add-user-section">
+            <button class="btn-add" type="button">
+                <span class="icon">➕</span> Add User
+            </button>
+        </div>
+
+        <table class="users-table">
+            <thead>
+                <tr>
+                    <th>user #</th>
+                    <th>FirstName</th>
+                    <th>LastName</th>
+                    <th>Birthdate</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Jean-Yves</td>
+                    <td>Martin</td>
+                    <td>1963-08-12</td>
+                    <td>
+                        <form action="editUser" method="POST" class="action-form">
+                            <button type="submit" class="btn-edit" title="Edit user">
+                                <span class="icon">✏️</span>
+                            </button>
+                            <button type="button" class="btn-delete" title="Delete user">
+                                <span class="icon">🗑️</span>
+                            </button>
+                        </form>
+                    </td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Marie</td>
+                    <td>Dubois</td>
+                    <td>1985-03-25</td>
+                    <td>
+                        <form action="editUser" method="POST" class="action-form">
+                            <button type="submit" class="btn-edit" title="Edit user" >
+                                <span class="icon">✏️</span>
+                            </button>
+                            <button type="button" class="btn-delete" title="Delete user">
+                                <span class="icon">🗑️</span>
+                            </button>
+                        </form>
+                    </td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Pierre</td>
+                    <td>Laurent</td>
+                    <td>1990-11-08</td>
+                    <td>
+                        <form action="editUser" method="POST" class="action-form">
+                            <button type="submit" class="btn-edit" title="Edit user">
+                                <span class="icon">✏️</span>
+                            </button>
+                            <button type="button" class="btn-delete" title="Delete user">
+                                <span class="icon">🗑️</span>
+                            </button>
+                        </form>
+                    </td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Sophie</td>
+                    <td>Bernard</td>
+                    <td>1978-06-15</td>
+                    <td>
+                        <form action="editUser" method="POST" class="action-form">
+                            <button type="submit" class="btn-edit" title="Edit user">
+                                <span class="icon">✏️</span>
+                            </button>
+                            <button type="button" class="btn-delete" title="Delete user">
+                                <span class="icon">🗑️</span>
+                            </button>
+                        </form>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

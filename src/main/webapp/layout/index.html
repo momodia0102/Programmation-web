@@ -1,37 +1,19 @@
 <!DOCTYPE html>
-<!--
-Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
-Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
--->
-<html lang="fr-fr">
+<html lang="fr">
 <head>
-    <title>Hello World</title>
-    <meta charset="UTF-8" />
-    <link href="../style/myCSSFile.css" rel="stylesheet" type="text/css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Login</title>
+    <link href="../style/indexStyle.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
-    <h1>This is my table</h1>
-    <table>
-        <tr>
-            <th>Team #</th>
-            <th>Players Name</th>
-            <th>Score</th>
-        </tr>
-        <tr>
-            <th>1</th>
-            <td>Ayato-Julis</td>
-            <td>97</td>
-        </tr>
-        <tr>
-            <th>2</th>
-            <td>Saya-Kirin</td>
-            <td>85</td>
-        </tr>
-        <tr>
-            <th colspan="2">Total</th>
-            <td>182</td>
-        </tr>
-    </table>
-    <p>Test branch1</p>
+    <div class="container">
+        <h1 class="title">Library Login</h1>
+        <form class="login-form">
+            <input type="text" class="input-field" placeholder="Login" name="login" required>
+            <input type="password" class="input-field" placeholder="Password" name="password" required>
+            <button type="submit" class="login-button">Login</button>
+        </form>
+    </div>
 </body>
 </html>
