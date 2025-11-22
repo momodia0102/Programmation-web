@@ -3,38 +3,89 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Create / Edit User</title>
+    <title>Create / Edit User page</title>
+    
+    <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css"> 
+    
+    <script type="text/javascript" src="../js/jquery-3.7.1.min.js"></script> 
+    <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
     <link href="../style/userStyle.css" rel="stylesheet" type="text/css" />
-</head>
+    </head>
 <body>
-    <div class="container">
-        <h2>Create / Edit User page</h2>
-        <form class="user-form" action="#" method="post">
-            <table class="user-table">
-                <tbody>
-                    <tr>
-                        <td class="label">user #</td>
-                        <td class="input-cell"><input type="text" name="user_id" readonly></td>
-                    </tr>
-                    <tr>
-                        <td class="label">FirstName</td>
-                        <td class="input-cell"><input type="text" name="firstname"></td>
-                    </tr>
-                    <tr>
-                        <td class="label">LastName</td>
-                        <td class="input-cell"><input type="text" name="lastname"></td>
-                    </tr>
-                    <tr>
-                        <td class="label">Birthdate</td>
-                        <td class="input-cell"><input type="date" name="birthdate"></td>
-                    </tr>
-                </tbody>
-            </table>
-
-            <div class="button-section">
-                <button type="submit" class="submit-btn">Save</button>
+    
+    <div class="py-5">
+        <div class="container">
+            
+            <div class="row">
+                <div class="col-md-12">
+                    <h1>Create / Edit User page</h1>
+                </div>
             </div>
-        </form>
+            
+            <div class="row">
+                <div class="col-md-12">
+                    
+                    <form action="saveuser.do" method="POST">
+                        <div class="table-responsive">
+                            
+                            <table class="table table-striped">
+                                <tbody>
+                                    
+                                    <tr>
+                                        <th scope="row" class="col-md-4">user #</th>
+                                        <td class="col-md-8">
+                                            1 
+                                            <input type="hidden" name="id" value="1" />
+                                        </td>
+                                    </tr>
+                                    
+                                    <tr>
+                                        <th scope="row" class="col-md-4">FirstName</th>
+                                        <td class="col-md-8">
+                                            <input type="text" 
+                                                   class="form-control" 
+                                                   name="FirstName" 
+                                                   value="Jean-Yves" 
+                                                   required="required" />
+                                        </td>
+                                    </tr>
+                                    
+                                    <tr>
+                                        <th scope="row" class="col-md-4">LastName</th>
+                                        <td class="col-md-8">
+                                            <input type="text" 
+                                                   class="form-control" 
+                                                   name="LastName" 
+                                                   value="Martin" 
+                                                   required="required" />
+                                        </td>
+                                    </tr>
+                                    
+                                    <tr>
+                                        <th scope="row" class="col-md-4">Birthdate</th>
+                                        <td class="col-md-8">
+                                            <input type="date" 
+                                                   class="form-control" 
+                                                   name="Birthdate" 
+                                                   value="1963-08-12" 
+                                                   required="required" />
+                                        </td>
+                                    </tr>
+                                </tbody>
+                                
+                                <tfoot>
+                                    <tr>
+                                        <td colspan="2" class="text-center">
+                                            <button type="submit" class="btn btn-block btn-primary mt-3">Save</button>
+                                        </td>
+                                    </tr>
+                                </tfoot>
+                            </table>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
     </div>
 </body>
 </html>
